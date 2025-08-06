@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "189226632954",
+    "project_id": "instagramclo-a136a",
+    "storage_bucket": "instagramclo-a136a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:189226632954:android:c469d0809b9859c882eb43",
+        "android_client_info": {
+          "package_name": "com.ihthiinstagram.instagram"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLOUOlZ9QHODNM1ofPi168MTui2yQY2xo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

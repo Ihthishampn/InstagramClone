@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "instagramclo-a136a",
+          "appId": "1:189226632954:android:c469d0809b9859c882eb43",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "instagramclo-a136a",
+          "configurations": {
+            "android": "1:189226632954:android:c469d0809b9859c882eb43",
+            "ios": "1:189226632954:ios:5a8207a1c2c7d70282eb43",
+            "macos": "1:189226632954:ios:5a8207a1c2c7d70282eb43",
+            "web": "1:189226632954:web:a917d0f63567941482eb43",
+            "windows": "1:189226632954:web:8ccb5891ab3c6ffb82eb43"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
